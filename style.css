@@ -1,0 +1,48 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background: #f4f4f4;
+}
+
+.container {
+  max-width: 500px;
+  margin: auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+input, textarea, select, button {
+  width: 100%;
+  margin: 5px 0;
+  padding: 10px;
+}
+
+button {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 5px;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+.review {
+  background: #f9f9f9;
+  padding: 10px;
+  margin: 10px 0;
+  border-left: 4px solid #4CAF50;
+}
+
+.review strong {
+  display: block;
+}
+
+.review span {
+  font-size: 12px;
+  color: gray;
+}
